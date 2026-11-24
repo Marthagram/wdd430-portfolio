@@ -1,4 +1,5 @@
 import ProjectList from '@/components/ProjectList';
+import Image from 'next/image';
 const projects = [
   {id: 1,
     title: ' A Backend technical project',
@@ -23,6 +24,14 @@ export default function Home() {
         <p className="text-lg text-gray-300">
           I am a full-stack developer learning Next.js and React. Here are some of my recent projects.
         </p>
+
+        <Image
+          src="/martha_corporate_picture.jpeg"
+          alt="Profile Picture"
+          width={150}
+          height={150}
+          className="rounded-full mx-auto border-4 border-blue-500"
+        />
       </section>
       <ProjectList projects={projects} />
     </main>
